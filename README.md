@@ -1,3 +1,5 @@
+[![MseeP.ai Security Assessment Badge](https://mseep.net/pr/66julienmartin-mcp-server-deepseek-r1-badge.png)](https://mseep.ai/app/66julienmartin-mcp-server-deepseek-r1)
+
 # Deepseek R1 MCP Server
 
 A Model Context Protocol (MCP) server implementation for the Deepseek R1 language model. Deepseek R1 is a powerful language model optimized for reasoning tasks with a context window of 8192 tokens.
